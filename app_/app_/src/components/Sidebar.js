@@ -16,6 +16,7 @@ const GROUPS = [
     { href: '/catalogo', icon: 'grid', label: 'Catálogo de espaços' },
     { href: '/agenda', icon: 'calendar', label: 'Agenda' },
     { href: '/meus-agendamentos', icon: 'clipboard', label: 'Meus agendamentos' },
+    { href: '/qr-code', icon: 'scan', label: 'QR Code' },
   ] },
   { title: 'Administração', items: [
     { href: '/aprovacoes', icon: 'check', label: 'Aprovações' },
